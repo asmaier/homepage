@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>videoassistent | Astromaier</title>
+    <link>/tag/videoassistent/</link>
+      <atom:link href="/tag/videoassistent/index.xml" rel="self" type="application/rss+xml" />
+    <description>videoassistent</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>de-DE</language><lastBuildDate>Tue, 30 Jun 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>/media/icon_hu0b7a4cb9992c9ac0e91bd28ffd38dd00_9727_512x512_fill_lanczos_center_3.png</url>
+      <title>videoassistent</title>
+      <link>/tag/videoassistent/</link>
+    </image>
+    
+    <item>
+      <title>Dank KI ist es heutzutage ...</title>
+      <link>/post/2026-06-30-dank-ki-ist-es-heutzutage/</link>
+      <pubDate>Tue, 30 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>/post/2026-06-30-dank-ki-ist-es-heutzutage/</guid>
+      <description>&lt;p&gt;Dank KI ist es heutzutage ein Leichtes herauszufinden, warum die deutsche Fußball-Nationalmannschaft in den letzten Jahren so schlecht bei der WM abgeschnitten hat. Wie der Plot unten von Claude Opus 4.8 eindeutig zeigt, kann Deutschland seit der Einführung des Videoassistenten (eng. VAR) bei der WM nicht mehr gewinnen. Ich bitte sofort den DFB und die Bildzeitung zu verständigen!&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>
